@@ -1,11 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 
-/*
-  Optional real photos: put your image files in /public/images and set the
-  paths below (for example "/images/home-hero.jpg"). When left empty, the
-  built-in illustrations are shown instead.
-*/
 const HERO_IMAGE = "";
 const APP_IMAGE = "";
 const TIPS_IMAGE = "";
@@ -513,18 +508,6 @@ const highlights = [
   "Manage bookings online",
 ];
 
-const previewSlots = [
-  { time: "09:00 AM", state: "open" },
-  { time: "09:30 AM", state: "booked" },
-  { time: "10:00 AM", state: "selected" },
-];
-
-const slotStyles = {
-  open: "border border-slate-200 text-slate-700",
-  booked: "bg-slate-100 text-slate-400 line-through",
-  selected: "bg-blue-600 text-white shadow-sm",
-};
-
 const specializations = [
   {
     name: "Cardiology",
@@ -830,21 +813,6 @@ const Home = () => {
                     <p className="text-xs text-slate-500">Available today</p>
                   </div>
                 </div>
-
-                <div className="mt-4 grid grid-cols-3 gap-2">
-                  {previewSlots.map((slot) => (
-                    <div
-                      key={slot.time}
-                      className={`rounded-lg px-1 py-2 text-center text-[11px] font-medium ${slotStyles[slot.state]}`}
-                    >
-                      {slot.time}
-                    </div>
-                  ))}
-                </div>
-
-                <div className="mt-3 rounded-lg bg-blue-600 py-2 text-center text-xs font-semibold text-white">
-                  Confirm appointment
-                </div>
               </div>
             </div>
 
@@ -884,7 +852,7 @@ const Home = () => {
       {/* Specializations */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <h2 className="home-display text-3xl font-semibold tracking-tight sm:text-4xl">
+          <h2 className="home-display text-5xl font-semibold tracking-tight sm:text-4xl">
             Our Specializations
           </h2>
           <p className="mt-4 text-lg text-slate-600">
