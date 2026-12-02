@@ -10,6 +10,7 @@ import {
   CheckCircle2,
   Hourglass,
   CalendarX2,
+  Ticket,
 } from "lucide-react";
 import Swal from "sweetalert2";
 
@@ -259,7 +260,26 @@ const MyAppointments = () => {
                         </div>
                       </div>
 
-                      <div className="flex flex-row items-center gap-3 md:flex-col md:items-end">
+                      <div className="flex flex-row flex-wrap items-center gap-3 md:flex-col md:items-end">
+                        {appointment.serialNumber && (
+                          <div
+                            className={`flex items-center gap-2 rounded-xl border border-dashed px-4 py-2 ${
+                              appointment.status === "cancelled"
+                                ? "border-slate-200 bg-slate-50 text-slate-400 line-through"
+                                : "border-blue-200 bg-blue-50 text-blue-700"
+                            }`}
+                          >
+                            <Ticket className="h-4 w-4" />
+                            <span className="text-xs font-medium">Serial</span>
+                            <span className="text-2xl font-bold leading-none">
+                              {String(appointment.serialNumber).padStart(
+                                2,
+                                "0",
+                              )}
+                            </span>
+                          </div>
+                        )}
+
                         <span
                           className={`flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold capitalize ${statusStyle.badge}`}
                         >

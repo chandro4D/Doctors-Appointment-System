@@ -1,14 +1,25 @@
 import { Link } from "react-router-dom";
 
 const DoctorCard = ({ doctor }) => {
-  return (
-    <div className="overflow-hidden rounded-xl bg-white shadow-md transition hover:-translate-y-1 hover:shadow-xl">
-      <img
-        src={doctor.image || "https://via.placeholder.com/500x400"}
-        alt={doctor.name}
-        className="h-56 w-full object-cover"
-      />
+  const fallbackImage = "https://placehold.co/600x600?text=Doctor";
 
+  return (
+    <div className="group overflow-hidden rounded-xl border border-slate-200 bg-white shadow-md transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+      {/* Doctor Image */}
+      <div className="h-60 w-full overflow-hidden bg-slate-100">
+        <img
+          src={doctor.image || fallbackImage}
+          alt={doctor.name}
+          loading="lazy"
+          onError={(e) => {
+            e.currentTarget.onerror = null;
+            e.currentTarget.src = fallbackImage;
+          }}
+          className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+        />
+      </div>
+
+      {/* Doctor Information */}
       <div className="p-5">
         <h3 className="text-xl font-bold text-slate-800">{doctor.name}</h3>
 
@@ -26,7 +37,7 @@ const DoctorCard = ({ doctor }) => {
 
         <Link
           to={`/doctors/${doctor._id}`}
-          className="mt-4 block rounded-lg bg-blue-600 py-2 text-center text-white hover:bg-blue-700"
+          className="mt-4 block rounded-lg bg-blue-600 py-2 text-center text-white transition hover:bg-blue-700"
         >
           View Details
         </Link>

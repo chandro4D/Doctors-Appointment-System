@@ -1,5 +1,6 @@
 const Appointment = require("../models/Appointment");
 const Doctor = require("../models/Doctor");
+const getNextSerial = require("../utils/getNextSerial");
 
 // ===============================
 // Create Appointment
@@ -47,6 +48,11 @@ const createAppointment = async (req, res) => {
     }
 
     // -------------------------------
+    // Get serial number (per doctor, per date)
+    // -------------------------------
+    const serialNumber = await getNextSerial(doctorId, appointmentDate);
+
+    // -------------------------------
     // Create appointment
     // -------------------------------
     const appointment = await Appointment.create({
@@ -54,6 +60,7 @@ const createAppointment = async (req, res) => {
       doctorId,
       appointmentDate,
       appointmentTime,
+      serialNumber,
       reason,
       fee: doctor.fee,
       status: "pending",
@@ -64,7 +71,7 @@ const createAppointment = async (req, res) => {
       .populate("patientId", "name email");
 
     res.status(201).json({
-      message: "Appointment booked successfully",
+      message: `Appointment booked. Your serial number is ${serialNumber}`,
       appointment: populatedAppointment,
     });
   } catch (error) {

@@ -1,0 +1,819 @@
+[
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000001"
+    },
+    "name": "Dr. Sarah Ahmed",
+    "specialization": "Cardiologist",
+    "qualification": "MBBS, MD (Cardiology)",
+    "experience": 12,
+    "fee": 1200,
+    "image": "https://pub-e2e1d4aa3c0646be8d9dbad2bfd83bc6.r2.dev/og-samples/doctor/doctor_02.png",
+    "description": "Experienced cardiologist specializing in heart disease prevention, hypertension, and cardiovascular care.",
+    "chamber": "City Heart Care Hospital, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "5:00 PM - 8:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000002"
+    },
+    "name": "Dr. James Wilson",
+    "specialization": "Neurologist",
+    "qualification": "MBBS, FCPS (Neurology)",
+    "experience": 15,
+    "fee": 1500,
+    "image": "https://pub-e2e1d4aa3c0646be8d9dbad2bfd83bc6.r2.dev/og-samples/doctor/doctor_01.png",
+    "description": "Neurologist focused on migraine, epilepsy, stroke prevention, and neurological disorders.",
+    "chamber": "Neuro Care Hospital, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "4:00 PM - 7:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000003"
+    },
+    "name": "Dr. Emily Carter",
+    "specialization": "Dermatologist",
+    "qualification": "MBBS, DDV",
+    "experience": 9,
+    "fee": 1000,
+    "image": "https://pub-e2e1d4aa3c0646be8d9dbad2bfd83bc6.r2.dev/og-samples/doctor/doctor_04.png",
+    "description": "Dermatologist specializing in acne, eczema, pigmentation, hair loss, and general skin health.",
+    "chamber": "SkinCare Medical Center, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "6:00 PM - 9:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000004"
+    },
+    "name": "Dr. Michael Brown",
+    "specialization": "Orthopedic Surgeon",
+    "qualification": "MBBS, MS (Orthopedics)",
+    "experience": 18,
+    "fee": 1400,
+    "image": "https://pub-e2e1d4aa3c0646be8d9dbad2bfd83bc6.r2.dev/og-samples/doctor/doctor_03.png",
+    "description": "Orthopedic specialist treating bone, joint, muscle, sports injuries, and arthritis conditions.",
+    "chamber": "Modern Orthopedic Hospital, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "3:00 PM - 6:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000005"
+    },
+    "name": "Dr. Olivia Martin",
+    "specialization": "Pediatrician",
+    "qualification": "MBBS, DCH",
+    "experience": 11,
+    "fee": 900,
+    "image": "https://pub-e2e1d4aa3c0646be8d9dbad2bfd83bc6.r2.dev/og-samples/doctor/doctor_06.png",
+    "description": "Pediatrician providing compassionate healthcare for infants, children, and adolescents.",
+    "chamber": "Children's Care Hospital, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Friday"
+    ],
+    "availableTime": "4:00 PM - 7:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000006"
+    },
+    "name": "Dr. Daniel Taylor",
+    "specialization": "General Physician",
+    "qualification": "MBBS, FCPS",
+    "experience": 10,
+    "fee": 700,
+    "image": "https://pub-e2e1d4aa3c0646be8d9dbad2bfd83bc6.r2.dev/og-samples/doctor/doctor_05.png",
+    "description": "General physician providing diagnosis and treatment for common illnesses, infections, and chronic conditions.",
+    "chamber": "Green Life Medical Center, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "6:00 PM - 9:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000007"
+    },
+    "name": "Dr. Sophia Anderson",
+    "specialization": "Gynecologist",
+    "qualification": "MBBS, FCPS (Gynecology)",
+    "experience": 14,
+    "fee": 1300,
+    "image": "https://pub-e2e1d4aa3c0646be8d9dbad2bfd83bc6.r2.dev/og-samples/doctor/doctor_08.png",
+    "description": "Gynecologist providing women's health, pregnancy care, reproductive health, and preventive services.",
+    "chamber": "Women's Health Center, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "5:30 PM - 8:30 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000008"
+    },
+    "name": "Dr. Robert Thomas",
+    "specialization": "ENT Specialist",
+    "qualification": "MBBS, DLO",
+    "experience": 13,
+    "fee": 1000,
+    "image": "https://pub-e2e1d4aa3c0646be8d9dbad2bfd83bc6.r2.dev/og-samples/doctor/doctor_07.png",
+    "description": "ENT specialist treating ear infections, sinus problems, allergies, hearing issues, and throat disorders.",
+    "chamber": "ENT & Hearing Care, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Thursday"
+    ],
+    "availableTime": "4:30 PM - 7:30 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000009"
+    },
+    "name": "Dr. Isabella Moore",
+    "specialization": "Psychiatrist",
+    "qualification": "MBBS, FCPS (Psychiatry)",
+    "experience": 8,
+    "fee": 1100,
+    "image": "https://images.pexels.com/photos/5998476/pexels-photo-5998476.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Psychiatrist providing professional support for anxiety, depression, stress, sleep, and emotional wellbeing.",
+    "chamber": "Wellness Medical Center, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Friday"
+    ],
+    "availableTime": "5:00 PM - 8:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000000a"
+    },
+    "name": "Dr. William Jackson",
+    "specialization": "Gastroenterologist",
+    "qualification": "MBBS, MD (Gastroenterology)",
+    "experience": 16,
+    "fee": 1400,
+    "image": "https://images.pexels.com/photos/19438558/pexels-photo-19438558.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Gastroenterologist specializing in digestive disorders, liver diseases, gastritis, and intestinal conditions.",
+    "chamber": "Digestive Health Hospital, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "3:30 PM - 6:30 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000000b"
+    },
+    "name": "Dr. Emma White",
+    "specialization": "Ophthalmologist",
+    "qualification": "MBBS, MS (Ophthalmology)",
+    "experience": 12,
+    "fee": 1000,
+    "image": "https://images.pexels.com/photos/5998482/pexels-photo-5998482.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Eye specialist providing comprehensive eye examinations, vision care, and treatment of common eye diseases.",
+    "chamber": "Vision Eye Hospital, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "4:00 PM - 7:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000000c"
+    },
+    "name": "Dr. David Harris",
+    "specialization": "Urologist",
+    "qualification": "MBBS, MS (Urology)",
+    "experience": 17,
+    "fee": 1500,
+    "image": "https://images.pexels.com/photos/19438559/pexels-photo-19438559.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Urologist specializing in urinary tract conditions, kidney stones, prostate health, and men's health.",
+    "chamber": "Urology Care Hospital, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "5:00 PM - 8:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000000d"
+    },
+    "name": "Dr. Mia Thompson",
+    "specialization": "Endocrinologist",
+    "qualification": "MBBS, MD (Endocrinology)",
+    "experience": 10,
+    "fee": 1200,
+    "image": "https://images.pexels.com/photos/8459997/pexels-photo-8459997.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Endocrinologist treating diabetes, thyroid disorders, hormonal problems, and metabolic conditions.",
+    "chamber": "Diabetes & Endocrine Center, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "6:00 PM - 9:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000000e"
+    },
+    "name": "Dr. Christopher Lewis",
+    "specialization": "Pulmonologist",
+    "qualification": "MBBS, MD (Pulmonology)",
+    "experience": 14,
+    "fee": 1300,
+    "image": "https://images.pexels.com/photos/19438560/pexels-photo-19438560.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Pulmonologist specializing in asthma, respiratory infections, COPD, and other breathing disorders.",
+    "chamber": "Respiratory Care Hospital, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Tuesday",
+      "Friday"
+    ],
+    "availableTime": "4:00 PM - 7:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000000f"
+    },
+    "name": "Dr. Grace Walker",
+    "specialization": "Dentist",
+    "qualification": "BDS, FCPS (Dentistry)",
+    "experience": 9,
+    "fee": 800,
+    "image": "https://images.pexels.com/photos/15752232/pexels-photo-15752232.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Dental specialist providing preventive care, fillings, root canal treatment, and cosmetic dentistry.",
+    "chamber": "Smile Dental Clinic, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "5:00 PM - 8:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000010"
+    },
+    "name": "Dr. Henry Hall",
+    "specialization": "Nephrologist",
+    "qualification": "MBBS, MD (Nephrology)",
+    "experience": 15,
+    "fee": 1400,
+    "image": "https://images.pexels.com/photos/19438561/pexels-photo-19438561.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Kidney specialist focused on chronic kidney disease, hypertension, and renal health.",
+    "chamber": "Kidney Care Hospital, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Thursday"
+    ],
+    "availableTime": "4:00 PM - 7:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000011"
+    },
+    "name": "Dr. Charlotte Young",
+    "specialization": "Oncologist",
+    "qualification": "MBBS, MD (Oncology)",
+    "experience": 19,
+    "fee": 1800,
+    "image": "https://images.pexels.com/photos/35914331/pexels-photo-35914331.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Medical oncologist experienced in cancer diagnosis, treatment planning, and supportive cancer care.",
+    "chamber": "Cancer Care Institute, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "3:00 PM - 6:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000012"
+    },
+    "name": "Dr. Matthew King",
+    "specialization": "General Surgeon",
+    "qualification": "MBBS, MS (Surgery)",
+    "experience": 16,
+    "fee": 1300,
+    "image": "https://images.pexels.com/photos/19438562/pexels-photo-19438562.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "General surgeon experienced in common surgical procedures and pre- and post-operative care.",
+    "chamber": "Central Surgical Hospital, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "5:00 PM - 8:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000013"
+    },
+    "name": "Dr. Amelia Wright",
+    "specialization": "Rheumatologist",
+    "qualification": "MBBS, MD (Rheumatology)",
+    "experience": 11,
+    "fee": 1200,
+    "image": "https://images.pexels.com/photos/37476742/pexels-photo-37476742.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Rheumatologist treating arthritis, joint pain, autoimmune disorders, and inflammatory conditions.",
+    "chamber": "Joint & Arthritis Center, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Friday"
+    ],
+    "availableTime": "4:00 PM - 7:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000014"
+    },
+    "name": "Dr. Benjamin Scott",
+    "specialization": "Hematologist",
+    "qualification": "MBBS, MD (Hematology)",
+    "experience": 13,
+    "fee": 1400,
+    "image": "https://images.pexels.com/photos/19438563/pexels-photo-19438563.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Hematology specialist focusing on blood disorders, anemia, clotting conditions, and related diseases.",
+    "chamber": "Blood Care Medical Center, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "5:00 PM - 8:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000015"
+    },
+    "name": "Dr. Lily Green",
+    "specialization": "Nutritionist",
+    "qualification": "MBBS, MSc (Nutrition)",
+    "experience": 7,
+    "fee": 700,
+    "image": "https://images.pexels.com/photos/32254667/pexels-photo-32254667.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Nutrition specialist helping patients develop practical dietary plans for healthy living and chronic disease management.",
+    "chamber": "Healthy Life Nutrition Center, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "6:00 PM - 9:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000016"
+    },
+    "name": "Dr. Andrew Adams",
+    "specialization": "Infectious Disease Specialist",
+    "qualification": "MBBS, MD (Infectious Diseases)",
+    "experience": 14,
+    "fee": 1200,
+    "image": "https://images.pexels.com/photos/19438564/pexels-photo-19438564.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Specialist in infectious diseases, fever management, bacterial infections, and travel-related illnesses.",
+    "chamber": "Infectious Disease Center, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Thursday"
+    ],
+    "availableTime": "4:00 PM - 7:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000017"
+    },
+    "name": "Dr. Natalie Baker",
+    "specialization": "Obstetrician",
+    "qualification": "MBBS, FCPS (Obstetrics)",
+    "experience": 13,
+    "fee": 1300,
+    "image": "https://images.pexels.com/photos/6749773/pexels-photo-6749773.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Obstetrician providing pregnancy monitoring, prenatal care, and maternal health services.",
+    "chamber": "Mother & Baby Hospital, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "5:00 PM - 8:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000018"
+    },
+    "name": "Dr. Daniel Clark",
+    "specialization": "Plastic Surgeon",
+    "qualification": "MBBS, MS (Plastic Surgery)",
+    "experience": 12,
+    "fee": 1600,
+    "image": "https://images.pexels.com/photos/19438565/pexels-photo-19438565.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Plastic surgeon specializing in reconstructive procedures, wound care, and selected cosmetic procedures.",
+    "chamber": "Advanced Surgical Center, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "3:00 PM - 6:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000019"
+    },
+    "name": "Dr. Rachel Evans",
+    "specialization": "Allergist",
+    "qualification": "MBBS, MD (Allergy & Immunology)",
+    "experience": 8,
+    "fee": 900,
+    "image": "https://images.pexels.com/photos/7904463/pexels-photo-7904463.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Allergy specialist treating seasonal allergies, asthma-related allergies, skin allergies, and immune conditions.",
+    "chamber": "Allergy & Immunology Clinic, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Friday"
+    ],
+    "availableTime": "5:00 PM - 8:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000001a"
+    },
+    "name": "Dr. Thomas Edwards",
+    "specialization": "Physiotherapist",
+    "qualification": "BPT, MSc (Physiotherapy)",
+    "experience": 10,
+    "fee": 800,
+    "image": "https://images.pexels.com/photos/19438566/pexels-photo-19438566.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Physiotherapy specialist helping patients recover from injuries, pain, mobility problems, and surgery.",
+    "chamber": "Rehab & Physiotherapy Center, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "6:00 PM - 9:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000001b"
+    },
+    "name": "Dr. Victoria Collins",
+    "specialization": "Internal Medicine",
+    "qualification": "MBBS, MD (Internal Medicine)",
+    "experience": 17,
+    "fee": 1100,
+    "image": "https://images.pexels.com/photos/4227069/pexels-photo-4227069.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Internal medicine specialist providing comprehensive adult healthcare and chronic disease management.",
+    "chamber": "MedPlus General Hospital, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "4:00 PM - 7:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000001c"
+    },
+    "name": "Dr. Joseph Stewart",
+    "specialization": "Neurosurgeon",
+    "qualification": "MBBS, MS, MCh (Neurosurgery)",
+    "experience": 20,
+    "fee": 2000,
+    "image": "https://images.pexels.com/photos/5722163/pexels-photo-5722163.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Neurosurgeon specializing in complex neurological conditions and surgical treatment of brain and spine disorders.",
+    "chamber": "Advanced Neuro Hospital, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "3:00 PM - 6:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000001d"
+    },
+    "name": "Dr. Hannah Morris",
+    "specialization": "Family Medicine",
+    "qualification": "MBBS, FCPS (Family Medicine)",
+    "experience": 9,
+    "fee": 700,
+    "image": "https://images.pexels.com/photos/17829429/pexels-photo-17829429.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Family medicine physician providing preventive care and treatment for patients of different age groups.",
+    "chamber": "Family Care Clinic, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "5:00 PM - 8:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000001e"
+    },
+    "name": "Dr. George Mitchell",
+    "specialization": "Pulmonologist",
+    "qualification": "MBBS, FCPS (Medicine), MD",
+    "experience": 15,
+    "fee": 1250,
+    "image": "https://images.pexels.com/photos/6762869/pexels-photo-6762869.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Respiratory medicine specialist providing diagnosis and treatment for chronic and acute breathing problems.",
+    "chamber": "Lung & Chest Care Center, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Friday"
+    ],
+    "availableTime": "4:30 PM - 7:30 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000001f"
+    },
+    "name": "Dr. Sophie Turner",
+    "specialization": "Pediatric Surgeon",
+    "qualification": "MBBS, MS (Pediatric Surgery)",
+    "experience": 14,
+    "fee": 1500,
+    "image": "https://images.pexels.com/photos/14628046/pexels-photo-14628046.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Pediatric surgeon providing specialized surgical care for infants, children, and adolescents.",
+    "chamber": "Children's Specialty Hospital, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "3:00 PM - 6:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000020"
+    },
+    "name": "Dr. Ryan Phillips",
+    "specialization": "Clinical Psychologist",
+    "qualification": "MSc, PhD (Clinical Psychology)",
+    "experience": 10,
+    "fee": 1000,
+    "image": "https://images.pexels.com/photos/10695742/pexels-photo-10695742.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Clinical psychologist providing evidence-based support for stress, anxiety, relationships, and emotional wellbeing.",
+    "chamber": "Mind & Wellness Center, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "6:00 PM - 9:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000021"
+    },
+    "name": "Dr. Laura Bennett",
+    "specialization": "Ophthalmologist",
+    "qualification": "MBBS, FCPS (Ophthalmology)",
+    "experience": 16,
+    "fee": 1200,
+    "image": "https://images.pexels.com/photos/3714743/pexels-photo-3714743.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Ophthalmologist providing comprehensive diagnosis and treatment for eye and vision-related conditions.",
+    "chamber": "Clear Vision Eye Center, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Friday"
+    ],
+    "availableTime": "4:00 PM - 7:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000022"
+    },
+    "name": "Dr. Steven Roberts",
+    "specialization": "Cardiologist",
+    "qualification": "MBBS, FCPS, MD (Cardiology)",
+    "experience": 21,
+    "fee": 1700,
+    "image": "https://images.pexels.com/photos/10826541/pexels-photo-10826541.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Senior cardiologist specializing in cardiovascular diagnosis, hypertension, and preventive heart care.",
+    "chamber": "National Heart Care Center, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Thursday"
+    ],
+    "availableTime": "3:00 PM - 6:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000023"
+    },
+    "name": "Dr. Anna Cooper",
+    "specialization": "Dermatologist",
+    "qualification": "MBBS, FCPS (Dermatology)",
+    "experience": 11,
+    "fee": 1000,
+    "image": "https://images.pexels.com/photos/5234502/pexels-photo-5234502.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Dermatologist providing clinical and cosmetic skin care for acne, pigmentation, eczema, and hair conditions.",
+    "chamber": "DermaCare Specialist Center, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "5:30 PM - 8:30 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000024"
+    },
+    "name": "Dr. Edward Phillips",
+    "specialization": "Orthopedic Specialist",
+    "qualification": "MBBS, D-Ortho, MS",
+    "experience": 13,
+    "fee": 1100,
+    "image": "https://images.pexels.com/photos/12660379/pexels-photo-12660379.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Orthopedic specialist treating joint pain, fractures, sports injuries, and musculoskeletal conditions.",
+    "chamber": "Bone & Joint Medical Center, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Tuesday",
+      "Friday"
+    ],
+    "availableTime": "5:00 PM - 8:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000025"
+    },
+    "name": "Dr. Maria Foster",
+    "specialization": "Gynecologist",
+    "qualification": "MBBS, FCPS, MRCOG",
+    "experience": 18,
+    "fee": 1500,
+    "image": "https://images.pexels.com/photos/37407196/pexels-photo-37407196.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Experienced gynecologist providing women's health, reproductive care, pregnancy counseling, and preventive services.",
+    "chamber": "Women's Wellness Hospital, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "4:00 PM - 7:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000026"
+    },
+    "name": "Dr. Kevin Morgan",
+    "specialization": "General Physician",
+    "qualification": "MBBS, FCPS (Medicine)",
+    "experience": 12,
+    "fee": 700,
+    "image": "https://images.pexels.com/photos/12793736/pexels-photo-12793736.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "General physician providing primary healthcare, routine consultations, and management of common illnesses.",
+    "chamber": "CarePoint Medical Center, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "6:00 PM - 9:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000027"
+    },
+    "name": "Dr. Jessica Reed",
+    "specialization": "Endocrinologist",
+    "qualification": "MBBS, FCPS, MD",
+    "experience": 13,
+    "fee": 1250,
+    "image": "https://images.pexels.com/photos/32254668/pexels-photo-32254668.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Endocrinology specialist focused on diabetes, thyroid disease, obesity, and hormonal disorders.",
+    "chamber": "Endocrine & Diabetes Center, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Friday"
+    ],
+    "availableTime": "5:00 PM - 8:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000028"
+    },
+    "name": "Dr. Mark Richardson",
+    "specialization": "Urologist",
+    "qualification": "MBBS, FCPS, MS (Urology)",
+    "experience": 16,
+    "fee": 1400,
+    "image": "https://images.pexels.com/photos/37407202/pexels-photo-37407202.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Urology specialist providing care for kidney stones, urinary disorders, prostate conditions, and men's health.",
+    "chamber": "Urology & Kidney Center, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Thursday"
+    ],
+    "availableTime": "4:00 PM - 7:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a1000000000000000029"
+    },
+    "name": "Dr. Claire Watson",
+    "specialization": "Neurologist",
+    "qualification": "MBBS, FCPS, MD (Neurology)",
+    "experience": 14,
+    "fee": 1450,
+    "image": "https://images.pexels.com/photos/6497902/pexels-photo-6497902.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Neurologist specializing in headaches, epilepsy, nerve disorders, stroke prevention, and neurological diagnosis.",
+    "chamber": "Brain & Nerve Care Hospital, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableTime": "3:30 PM - 6:30 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000002a"
+    },
+    "name": "Dr. Samuel Brooks",
+    "specialization": "Gastroenterologist",
+    "qualification": "MBBS, FCPS, MD (Gastroenterology)",
+    "experience": 17,
+    "fee": 1500,
+    "image": "https://images.pexels.com/photos/14438785/pexels-photo-14438785.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Gastroenterologist specializing in digestive health, liver conditions, gastritis, and gastrointestinal disorders.",
+    "chamber": "Digestive Disease Institute, Dhaka",
+    "availableDays": [
+      "Saturday",
+      "Monday",
+      "Wednesday"
+    ],
+    "availableTime": "4:00 PM - 7:00 PM"
+  },
+  {
+    "_id": {
+      "$oid": "68d0a100000000000000002b"
+    },
+    "name": "Dr. Rebecca Hill",
+    "specialization": "Pediatrician",
+    "qualification": "MBBS, FCPS (Pediatrics)",
+    "experience": 12,
+    "fee": 950,
+    "image": "https://images.pexels.com/photos/5998480/pexels-photo-5998480.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "description": "Pediatrician providing routine child healthcare, vaccination guidance, growth monitoring, and illness management.",
+    "chamber": "Little Stars Children's Clinic, Dhaka",
+    "availableDays": [
+      "Sunday",
+      "Tuesday",
+      "Friday"
+    ],
+    "availableTime": "5:00 PM - 8:00 PM"
+  }
+]

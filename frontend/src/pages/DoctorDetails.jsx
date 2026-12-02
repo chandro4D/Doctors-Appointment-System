@@ -101,10 +101,14 @@ const DoctorDetails = () => {
         reason,
       });
 
+      const serialNumber = response.data.appointment?.serialNumber;
+
       Swal.fire({
         icon: "success",
         title: "Appointment Booked",
-        text: response.data.message,
+        text: serialNumber
+          ? `Your serial number is ${serialNumber}`
+          : response.data.message,
       });
 
       navigate("/my-appointments");

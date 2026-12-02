@@ -24,6 +24,11 @@ const appointmentSchema = new mongoose.Schema(
       required: true,
     },
 
+    serialNumber: {
+      type: Number,
+      min: 1,
+    },
+
     reason: {
       type: String,
       default: "",
@@ -43,6 +48,15 @@ const appointmentSchema = new mongoose.Schema(
   },
   {
     timestamps: true,
+  },
+);
+
+// No duplicate serial for the same doctor and date
+appointmentSchema.index(
+  { doctorId: 1, appointmentDate: 1, serialNumber: 1 },
+  {
+    unique: true,
+    partialFilterExpression: { serialNumber: { $exists: true } },
   },
 );
 
